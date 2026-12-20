@@ -23,7 +23,7 @@ A lightweight, multithreaded TCP port scanner written in Python. PortPeek helps 
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/<your-username>/portpeek.git
+git clone git@github.com:HAxeral-dot/PortPeek.git
 cd portpeek
 python3 -m venv venv
 source venv/bin/activate
@@ -35,7 +35,7 @@ Or run everything in one go: `bash install.sh`
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/<your-username>/portpeek.git
+git clone git@github.com:HAxeral-dot/PortPeek.git
 cd portpeek
 python -m venv venv
 venv\Scripts\Activate.ps1
